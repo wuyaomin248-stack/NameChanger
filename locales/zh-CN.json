@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "locale": "zh-CN",
+  "messages": {
+    "window.title": "玩家改名",
+    "plugin.description": "显示当前玩家昵称，通过游戏改名接口提交新名字并核对回执与同步结果",
+    "field.current": "当前名字：{0}",
+    "field.name": "新名字",
+    "action.submit": "提交改名",
+    "action.refresh": "刷新",
+    "error.input": "请输入 1–64 个单行字符，不含控制字符及 < >",
+    "result.pending": "已提交，等候改名回执",
+    "result.sync": "服务器已接受，正在核对当前名字",
+    "result.success": "已改名为：{0}",
+    "result.rejected": "服务器未接受改名，错误码：{0}",
+    "result.changed": "账号已切换，请重新输入名字",
+    "result.unavailable": "请进入游戏世界后点击刷新",
+    "result.timeout": "30 秒内尚未确认结果，点击刷新后再继续"
+  }
+}
