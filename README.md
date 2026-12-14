@@ -6,7 +6,7 @@
 
 ## 使用
 
-1. 安装 [Cabbird v1.2.1](https://github.com/CabbirdAP/Cabbird/releases/tag/v1.2.1)，下载本仓库 Release 的 **Windows x64 安装包**。
+1. 安装 [Cabbird v1.5.1](https://github.com/CabbirdAP/Cabbird/releases/tag/v1.5.1)，下载本仓库 Release 的 **Windows x64 安装包**。
 2. 退出游戏，把压缩包内的 `NameChanger` 文件夹放入 `Cabbird/plugins/`。
 3. 启动游戏，在 Cabbird 启用 **玩家改名**；进入游戏世界后展开窗口。
 4. 输入新名字，点击 **提交改名**，查看结果；**刷新**只读取名字和既有请求结果。
